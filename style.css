@@ -1,0 +1,361 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+.image
+{
+    width:100%;
+  height:500vw;
+    background-color: rgba(54, 25, 158, 0.692);
+    position: absolute;
+    top: 0;
+background-attachment: fixed;
+
+
+}
+.box{
+background-attachment: fixed;
+background-size: cover;
+
+height:600vw;
+    background-image: url("bg.jpg");    
+}
+h1{
+    text-align: center;
+  margin-top: 20vw;
+  font-size: 4vw;
+}
+h4{
+       text-align: center;
+       color: white; 
+       font-size: 2vw;
+}
+.oct{
+    width: 7vw;
+    height: auto;
+    position: absolute;
+    left: 89vw;
+    top: 0;
+}
+.fa-chevron-down{
+    position: absolute;
+    left: 49vw;
+    top:53w;
+    color: red;
+font-size: 4vw;
+
+
+
+}
+
+.icon{
+    animation: pulse;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+.line{
+  width: 40vw;
+  height: 1px;
+  background-color: white;
+margin-top:5vw;
+margin-left:30vw;
+}
+h3{
+    margin-left: 48vw;
+    margin-top:7vw;
+}
+h5{
+    color: white;
+    text-transform: uppercase;
+    font-size:3vw;
+    position: absolute;
+    left: 38vw;
+}
+.container{
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+overflow-x: scroll;
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+ animation: fadeInUp; 
+ animation-duration: 4s; 
+}
+
+.container2{
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+  position: absolute;
+  left:60vw;
+overflow-x: scroll;
+scrollbar-width: 35 thin;
+ animation: fadeInDown; 
+ animation-duration: 4s; 
+animation-iteration-count: infinite;
+
+}
+.container3{
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ margin-top: 15vw;
+overflow-x: scroll;
+scrollbar-width: 35 thin;
+ animation: fadeInRight; 
+ animation-duration: 4s;
+animation-iteration-count: infinite;
+
+   
+}
+.container4 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ animation: fadeInLeft; 
+ animation-duration: 4s; 
+  position: absolute;
+  left:60vw;
+animation-iteration-count: infinite;
+
+overflow-x: scroll;
+scrollbar-width: 35 thin;
+   
+}
+.container5 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ margin-top: 15vw;
+overflow-x: scroll;
+scrollbar-width: 35 thin;
+ animation: fadeInRight; 
+ animation-duration: 4s; 
+animation-iteration-count: infinite;
+
+   
+}
+.container6 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ animation: fadeInLeft; 
+ animation-duration: 4s; 
+  position: absolute;
+  left:60vw;
+overflow-x: scroll;
+animation-iteration-count: infinite;
+
+scrollbar-width: 35 thin;
+   
+}.container7 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+margin-top: 15vw;
+overflow-x: scroll;
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+
+ 
+   
+}.container8 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+position:absolute;
+left: 60vw;
+overflow-x: scroll;
+ animation: fadeInRight; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+span{
+    color: blue;
+
+}
+.one{
+    color: chocolate;
+}
+footer{
+    width: 100%;
+    height:80vw;
+    background-color: rgb(4, 4, 73);
+    background-attachment: fixed;
+ 
+}
+b{
+    text-transform: uppercase;
+    color: white;
+    font-size: 3vw;
+    
+}
+a{
+ padding-left: 2vw;
+ padding-right: 2vw;
+padding:2vw ;
+    color: rgb(129, 21, 39);
+    border: 2px solid  rgb(129, 21, 39);
+    background-color:rgb(6, 6, 82);
+ 
+}
+a:hover{
+    background-color: rgb(128, 24, 44);
+    color: white;
+transform: rotatex(30deg);
+transition-property: background-color;
+transition-duration: 2s;
+transition-timing-function: ease-in-out;
+}
+.container11 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+position:absolute;
+left: 60vw;
+overflow-x: scroll;
+ animation: flip; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+.container9 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ margin-top: 5vw;
+overflow-x: scroll;
+ animation: flipInX ; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+.container12 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+position:absolute;
+left: 60vw;
+overflow-x: scroll;
+ animation: flipOutY; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+
+.container13 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ margin-top: 5vw;
+overflow-x: scroll;
+ animation: zoomIn; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+.container14 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+position:absolute;
+left: 60vw;
+overflow-x: scroll;
+ animation: zoomInDown; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+.container15 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+ margin-top: 5vw;
+overflow-x: scroll;
+ animation: zoomInLeft; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+animation-iteration-count: infinite;
+   
+   
+}
+
+.container16 {
+    width: 30vw;
+    height:10vw;
+    background-color: rgb(2, 1, 43);
+    border:1vw solid white;
+    color: blue;
+animation-iteration-count: infinite;
+position:absolute;
+left: 60vw;
+overflow-x: scroll;
+ animation: zoomInLeft; 
+ animation-duration: 4s; 
+scrollbar-width: 35 thin;
+}
+.save{
+    width: 60vw;
+    height: 5vw;
+    font-size: 2vw;
+ border: 2px solid rgb(11, 11, 80);
+ margin-top: 3vw;
+ margin-left: 3vw;
+
+}
+.line2{
+    width: 60vw;
+    height: 1px;
+    background-color: white;
+}
+.div{
+    width: 20vw;
+    height: 12vw;
+    border: 2px solid  rgb(11, 11, 80);
+}
+
+
